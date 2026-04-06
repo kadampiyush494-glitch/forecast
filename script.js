@@ -7,7 +7,7 @@
 // CONFIG
 // ============================================================
 const CONFIG = {
-  API_KEY: 'b9cc3dff2425645df422ae40225851dd', // <-- Replace with your OpenWeatherMap API key
+  API_KEY: 'f9e6abf89dccf1aaa7133630394b6793', // <-- Replace with your OpenWeatherMap API key
   BASE_URL: 'https://api.openweathermap.org/data/2.5',
   ICON_URL: 'https://openweathermap.org/img/wn',
   MAX_HISTORY: 8,
